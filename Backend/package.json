@@ -1,0 +1,16 @@
+{
+    "name": "App_Fac_DGI",
+    "version": "1.0.0",
+    "main": "src/server.js",
+    "scripts": {
+      "start": "node src/server.js"
+    },
+    "dependencies": {
+      "bcryptjs": "^2.4.3",
+      "better-sqlite3": "^11.7.0",
+      "cors": "^2.8.5",
+      "express": "^4.21.2",
+      "jsonwebtoken": "^9.0.2",
+      "morgan": "^1.10.0"
+    }
+  }  
